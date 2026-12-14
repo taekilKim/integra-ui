@@ -122,6 +122,8 @@ npm run pack:react
 
 ## 다음 단계
 
+최근 커밋 이후의 짧은 후속 작업 목록은 [작업 계획](PLAN.md)에 정리했습니다.
+
 1. Core 5 전체를 `@integra-ui/react`의 단일 API로 추출
 2. 별도 consumer 앱에서 tarball 설치와 스타일·타입 검증
 3. Storybook에 Core 5의 상태·반응형·접근성 시나리오 추가
